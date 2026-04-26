@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Form</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero-card">
+        <p class="eyebrow">Jenkins demo</p>
+        <h1>Student registration form</h1>
+        <p class="lead">
+          A compact student form with validation that Jenkins can test on every build.
+        </p>
+
+        <form class="student-form" data-student-form novalidate>
+          <label>
+            Full name
+            <input name="fullName" type="text" placeholder="Aarav Sharma" autocomplete="name" />
+          </label>
+
+          <label>
+            Student ID
+            <input name="studentId" type="text" placeholder="STU-1024" autocomplete="off" />
+          </label>
+
+          <label>
+            Email
+            <input name="email" type="email" placeholder="student@example.com" autocomplete="email" />
+          </label>
+
+          <label>
+            Course
+            <input name="course" type="text" placeholder="Computer Science" />
+          </label>
+
+          <label>
+            Grade level
+            <select name="gradeLevel">
+              <option value="">Select a grade</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+            </select>
+          </label>
+
+          <button type="submit">Save student</button>
+        </form>
+
+        <p class="status" data-form-status aria-live="polite"></p>
+      </section>
+    </main>
+  </body>
+</html>
